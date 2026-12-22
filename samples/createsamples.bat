@@ -1,0 +1,1 @@
+opencv_createsamples -info positives/info.txt -bg negatives/negatives.txt -vec vector/nose.vec -w 15 -h 20

@@ -1,0 +1,1 @@
+nose.vec hasil pembuatan sampel dari opencv_createsampeles.exe
